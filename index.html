@@ -1,137 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="description" content="Willow Bank Animal Rescue helps dogs, cats and rabbits find new homes.">
-        <title>Willow Bank Animal Rescue | Home</title>
-        <link rel="stylesheet" href="css/style.css">
-    </head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Willow Bank is a small animal rescue centre for dogs, cats and rabbits.">
+  <title>Home | Willow Bank Animal Rescue</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><img src="images/logo.svg" alt="">Willow Bank Rescue</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="animals.html">Find a pet <span class="fav-count" title="Saved favourites">0</span></a></li>
+        <li><a href="get-involved.html">Get involved</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><button id="theme-btn" type="button">Dark mode</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <body>
-        <header class="site-header">
-            <div class="container">
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Every animal deserves a warm place to land.</h1>
+          <p>Willow Bank is a small rescue centre. We look after dogs, cats and rabbits until they find a home of their own.</p>
+          <div class="hero-buttons">
+            <a href="animals.html" class="btn">Meet our animals</a>
+            <a href="get-involved.html" class="btn btn-outline">Volunteer with us</a>
+          </div>
+        </div>
+        <img class="hero-image" src="images/max.jpg" onerror="this.onerror=null; this.src='images/logo.svg'" alt="Photo of a smiling golden spaniel" width="380" height="380">
+      </div>
+    </section>
 
-                <a class="logo" href="index.html">
-                    <img src="images/logo.svg" alt="Willow Bank Animal Rescue Logo">
-                    </a>
-                    <button class="menu-toggle" type="button" aria-label="open menu" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <section class="stats" aria-label="Our year in numbers">
+      <div class="container">
+        <ul>
+          <li><span class="counter" data-target="214">0</span>animals rehomed this year</li>
+          <li><span class="counter" data-target="38">0</span>active volunteers</li>
+          <li><span class="counter" data-target="19">0</span>animals waiting for a home</li>
+        </ul>
+      </div>
+    </section>
 
-                    <nav id="main-nav" aria-label="Main navigation">
-                        <ul>
-                            <li><a href="index.html" aria-current="page">Home</a></li>
-                            <li><a href="animals.html">Find a pet (<span class="fav-count">0</span>)</a></li>
-                            <li><a href="get-involved.html">Get involved</a></li>
-                            <li><a href="about.html">About</a></li>
-                        </ul>
-                    </nav>
-                    <button id="theme-btn" type="button">Dark mode</button>
+    <section>
+      <div class="container">
+        <h2>Some of our residents</h2>
+        <div class="card-grid">
+        <article class="card">
+          <img src="images/max.jpg" onerror="this.onerror=null; this.src='images/logo.svg'" alt="Photo of a golden spaniel">
+          <div class="card-body">
+            <h3>Max</h3>
+            <p class="card-meta">Spaniel, 6 years</p>
+            <a href="animals.html" class="btn btn-outline">See all animals</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/oliver.jpg" onerror="this.onerror=null; this.src='images/logo.svg'" alt="Photo of a ginger tabby cat">
+          <div class="card-body">
+            <h3>Oliver</h3>
+            <p class="card-meta">Ginger tabby, 5 years</p>
+            <a href="animals.html" class="btn btn-outline">See all animals</a>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
 
-                
-            </div>
-        </header>
+    <section>
+      <div class="container">
+        <h2>How adoption works</h2>
+        <ol class="steps">
+          <li>Browse the animals online and save the ones you like.</li>
+          <li>Visit the centre and spend time with them.</li>
+          <li>We pop round for a friendly home check.</li>
+          <li>Sign the paperwork and take your new friend home.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <address>
+          <strong>Willow Bank Animal Rescue</strong><br>
+          12 Willow Lane, Smethwick<br>
+          Phone: 07345 132429<br>
+          <a href="mailto:willoband@gmail.com">willoband@gmail.com</a>
+        </address>
+        <p>Open Monday to Friday<br>10am - 4pm</p>
+      </div>
+      <p class="copyright">&copy; <span id="year">2026</span> Willow Bank Animal Rescue. A student project - not a real charity.</p>
+    </div>
+  </footer>
 
-
-        <main>
-            <section class="hero" aria-labelledby="hero-heading">
-                <div class="container">
-                    <div class="hero-inner">
-
-                        <div class="hero-text">
-                            <h1 id="hero-heading">Find your new best friend</h1>
-                            <p>At Willow Bank we look after dogs, cats and rabbits until the right family comes along. come and meet them.</p>
-                            <a class="btn" href="animals.html">Find a pet</a>
-                            <a class="btn btn-outline" href="get-involved.html">Get involved</a>
-                        </div>
-
-                        <img src="images/dog-tan.svg" alt="A happy tan dog">
-                    </div>
-                </div>
-            </section>
-
-
-            <section class="stats" aria-labelledby="stats-heading">
-                <div class="container">
-                    <h2 id="stats-heading">What we have achieved</h2>
-                    <ul>
-                        <li>
-                            <span class="counter" data-target="214">0</span>
-                            <p>Animals found new homes</p>
-                        </li>
-                        <li>
-                            <span class="counter" data-target="48">0</span>
-                            <p>Volunteers who help us</p>
-                        </li>
-                        <li>
-                            <span class="counter" data-target="17">0</span>
-                            <p>Animals still waiting</p>
-                        </li>
-                    </ul>
-                </div>
-            </section>
-
-            <section class="featured" aria-labelledby="featured-heading">
-                <div class="container">
-                    <h2 id="featured-heading">Animals looking for a home</h2>
-
-                    <div class="card-grid">
-
-                        <article class="card">
-                            <img src="images/dog-brown.svg" alt="Maple, a brown dog">
-                            <div class="card-body">
-                                <h3>Maple</h3>
-                                <p class="card-meta">Dog, 3 years old</p>
-                                <p>Maple is gentle and loves going for walks. She is great with children.</p>
-                                <a class="btn btn-outline" href="animals.html">Meet Maple</a>
-                            </div>
-                        </article>
-
-                        <article class="card">
-                            <img src="images/cat-orange.svg" alt="Marmalade, an orange cat">
-                            <div class="card-body">
-                                <h3>Marmalade</h3>
-                                <p class="card-meta">cat,5 years old</p>
-                                <p>Marmalade is a calm and loves a cuddle. His favourite place is a sunny windowsill.</p>
-                                <a class="btn btn-outline" href="animals.html">Meet Marmalade</a>
-                            </div>
-                        </article>
-
-                        <article class="card">
-                            <img src="images/rabbit-white.svg" alt="Snowdrop, a white rabbit">
-                            <div class="card-body">
-                                <h3>Snowdrop</h3>
-                                <p class="card-meta">Rabbit, 1 year old</p>
-                                <p>Snowdrop is curious and playful. She needs a safe garden to hop around in.</p>
-                                <a class="btn btn-outline" href="animals.html">Meet Snowdrop</a>
-                            </div>
-                        </article>
-
-                    </div>
-                </div>
-            </section>
-
-            <section class="how-it-works" aria-labelledby="steps-heading">
-                <div class="container">
-                    <h2 id="steps-heading">How to adopt</h2>
-                    <ol class="steps">
-                        <li><strong>Choose a pet.</strong> Look through our animals and save the ones you like.</li>
-                        <li><strong>Get in touch.</strong> Send us a message about your home and which animal you would like to meet.</li>
-                        <li><strong>Come and visit.</strong> Spend some time with the animal at our centre.</li>
-                        <li><strong>Welcome them home.</strong> Fill in the forms and take your new friend home.</li>
-                    </ol>
-                </div>
-            </section>
-
-        </main>
-
-        <footer class="site-footer">
-            <div class="container">
-                <p>&copy; <span id="year">2026</span> Willow Bank Animal Rescue. A made-up rescue centre for a coursework project.</p>
-            </div>
-        </footer>
-
-        <script src="js/jquery.min.js"></script>
-        <script src="js/main.js"></script>
-    </body>
-
+  <script src="js/jquery.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
 </html>
