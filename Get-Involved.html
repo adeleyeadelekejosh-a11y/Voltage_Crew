@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Volunteer at Willow Bank Animal Rescue.">
+  <title>Get involved | Willow Bank Animal Rescue</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><img src="images/logo.svg" alt="">Willow Bank Rescue</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="animals.html">Find a pet <span class="fav-count" title="Saved favourites">0</span></a></li>
+        <li><a href="get-involved.html" class="active">Get involved</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><button id="theme-btn" type="button">Dark mode</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <h1>Get involved</h1>
+        <div class="two-col">
+          <div>
+            <p>We run on volunteers. Fill in the form and we will get back to you within a week.</p>
+
+            <div id="success-box" class="success-box" role="status"></div>
+
+            <form id="volunteer-form" novalidate>
+              <div class="form-group">
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" autocomplete="name">
+                <span class="error-msg" id="name-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email">
+                <span class="error-msg" id="email-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone number</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel">
+                <span class="error-msg" id="phone-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age">
+                <span class="error-msg" id="age-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="role">Role</label>
+                <select id="role" name="role">
+                  <option value="">Choose a role...</option>
+                  <option>Dog walker</option>
+                  <option>Cat cuddler</option>
+                  <option>Kennel and cattery helper</option>
+                  <option>Fundraising and events</option>
+                  <option>Reception and admin</option>
+                </select>
+                <span class="error-msg" id="role-error" aria-live="polite"></span>
+              </div>
+
+              <fieldset>
+                <legend>Days you could help</legend>
+                <label><input type="checkbox" name="days" value="Monday"> Monday</label>
+                <label><input type="checkbox" name="days" value="Tuesday"> Tuesday</label>
+                <label><input type="checkbox" name="days" value="Wednesday"> Wednesday</label>
+                <label><input type="checkbox" name="days" value="Thursday"> Thursday</label>
+                <label><input type="checkbox" name="days" value="Friday"> Friday</label>
+                <span class="error-msg" id="days-error" aria-live="polite"></span>
+              </fieldset>
+
+              <div class="form-group">
+                <label for="message">Why would you like to volunteer?</label>
+                <textarea id="message" name="message" rows="5"></textarea>
+                <small id="char-count">0 characters</small>
+                <span class="error-msg" id="message-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label style="font-weight:normal"><input type="checkbox" id="consent"> I am happy for Willow Bank to contact me about volunteering.</label>
+                <span class="error-msg" id="consent-error" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn">Send my details</button>
+            </form>
+          </div>
+
+          <aside>
+            <div class="side-box">
+              <h2>What volunteers do</h2>
+              <ul>
+                <li>Walk and play with the dogs</li>
+                <li>Socialise shy cats</li>
+                <li>Help clean kennels and runs</li>
+                <li>Run our weekend fundraising stalls</li>
+              </ul>
+              <p>No experience needed. We train everyone.</p>
+            </div>
+
+            <div class="side-box" id="signup-section" style="margin-top:1.5rem">
+              <h2>Sent from this browser</h2>
+              <ul id="signup-list"></ul>
+              <button type="button" class="btn btn-outline" id="clear-signups">Clear list</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <address>
+          <strong>Willow Bank Animal Rescue</strong><br>
+          12 Willow Lane, Smethwick<br>
+          Phone: 07345 132429<br>
+          <a href="mailto:willoband@gmail.com">willoband@gmail.com</a>
+        </address>
+        <p>Open Monday to Friday<br>10am - 4pm</p>
+      </div>
+      <p class="copyright">&copy; <span id="year">2026</span> Willow Bank Animal Rescue. A student project - not a real charity.</p>
+    </div>
+  </footer>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>

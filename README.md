@@ -39,7 +39,7 @@ Voltage_Crew/
 | Name | Contribution |
 | Adeleke Joshua Adeleye | Home page (`index.html', 'about.html', 'get-involved.html', 'animals.html' ) |
 | Abishek Basnet  | CSS |
-| 
+| Melin Raj Panta  | javascript and image |
 
 ## Use guide
 
