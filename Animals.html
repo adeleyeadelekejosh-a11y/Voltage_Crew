@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the dogs, cats and rabbits waiting for a home at Willow Bank.">
+  <title>Find a pet | Willow Bank Animal Rescue</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><img src="images/logo.svg" alt="">Willow Bank Rescue</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="animals.html" class="active">Find a pet <span class="fav-count" title="Saved favourites">0</span></a></li>
+        <li><a href="get-involved.html">Get involved</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><button id="theme-btn" type="button">Dark mode</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <h1>Find a pet</h1>
+        <p>Use the buttons or search box to narrow things down. Tap the heart to save an animal - we'll remember it next time you visit.</p>
+
+        <div class="controls">
+          <label for="search" style="position:absolute;left:-9999px">Search by name or breed</label>
+          <input type="search" id="search" placeholder="Search by name or breed">
+          <button type="button" class="filter-btn active" data-type="all">All</button>
+          <button type="button" class="filter-btn" data-type="dog">Dogs</button>
+          <button type="button" class="filter-btn" data-type="cat">Cats</button>
+          <button type="button" class="filter-btn" data-type="rabbit">Rabbits</button>
+          <button type="button" class="filter-btn" id="fav-filter" aria-pressed="false">Saved only</button>
+        </div>
+
+        <p id="result-count" aria-live="polite"></p>
+        <div id="animal-grid" class="card-grid"></div>
+      </div>
+    </section>
+
+    <div id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+      <div class="modal-box">
+        <button type="button" id="modal-close" aria-label="Close">&times;</button>
+        <img id="modal-img" src="images/logo.svg" alt="">
+        <h2 id="modal-name"></h2>
+        <p id="modal-meta" class="card-meta"></p>
+        <p id="modal-about"></p>
+        <a href="get-involved.html" class="btn">Ask about adopting</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <address>
+          <strong>Willow Bank Animal Rescue</strong><br>
+          12 Willow Lane, Smethwick<br>
+          Phone: 07345 132429<br>
+          <a href="mailto:willoband@gmail.com">willoband@gmail.com</a>
+        </address>
+        <p>Open Monday to Friday<br>10am - 4pm</p>
+      </div>
+      <p class="copyright">&copy; <span id="year">2026</span> Willow Bank Animal Rescue. A student project - not a real charity.</p>
+    </div>
+  </footer>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animals.js"></script>
+</body>
+</html>
