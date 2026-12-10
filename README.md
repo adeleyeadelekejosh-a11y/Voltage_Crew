@@ -51,4 +51,4 @@ HTML, CSS, JavaScript and jQuery.
 
 ## Use of AI
 
-I used an AI assistant (Claude) to help me understand the brief, draft the structure of `index.html` and check my code for mistakes. 
+I used an AI assistant (Claude) to help me understand the brief, draft the structure of `index.html` and check my codes for mistakes.  
