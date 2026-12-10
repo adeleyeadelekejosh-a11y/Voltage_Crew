@@ -51,4 +51,4 @@ HTML, CSS, JavaScript and jQuery.
 
 ## Use of AI
 
-I used an AI assistant (Claude) to help me understand the brief, draft the structure of `index.html` and check my code for mistakes. I typed and edited the code in VS Code and can explain it.
+I used an AI assistant (Claude) to help me understand the brief, draft the structure of `index.html` and check my code for mistakes. 
